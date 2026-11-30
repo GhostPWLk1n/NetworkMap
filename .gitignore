@@ -4,3 +4,12 @@ dist/
 # Настройка Битрикс24 с ключом доступа — на любой глубине (например, data/bitrix.yml
 # рядом с базой сервера). Образец без ключа — bitrix.example.yml, он в репозитории.
 bitrix.yml
+
+# Local Bitrix24 credentials, certificates and generated data.
+**/*webhook*.txt
+**/secrets/
+**/skip-dates.txt
+**/*.pem
+__pycache__/
+*.py[cod]
+/.agents/skills/bitrix-absence/
